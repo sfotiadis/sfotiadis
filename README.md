@@ -1,5 +1,5 @@
 # Spiridon Fotiadis
-Platform Engineer · Go Developer · Homelab Enthusiast
+DevOps Engineer · Go Developer · Homelab Enthusiast
 
 [![Linkedin](https://img.shields.io/badge/LinkedIn-Spiridon_Fotiadis-blue?logo=Linkedin&logoColor=blue&labelColor=black)](https://www.linkedin.com/in/spiridon-fotiadis-663a4b1b6)
 
